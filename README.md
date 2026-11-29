@@ -43,13 +43,6 @@ The system works by:
 
 ## Installation
 
-Clone the repository:
-
-```bash
-git clone https://github.com/ilhamptr/aol_comvis.git
-cd aol_comvis
-```
-
 Install dependencies:
 
 ```bash
